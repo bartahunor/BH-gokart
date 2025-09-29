@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BH-gokart", "BH-gokart.csproj", "{464E2397-CD41-4CDD-A87D-DEAD59B0C55D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{464E2397-CD41-4CDD-A87D-DEAD59B0C55D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{464E2397-CD41-4CDD-A87D-DEAD59B0C55D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{464E2397-CD41-4CDD-A87D-DEAD59B0C55D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{464E2397-CD41-4CDD-A87D-DEAD59B0C55D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03D48DA1-84F3-4A33-A317-CB6A5B3DB69B}
+	EndGlobalSection
+EndGlobal
