@@ -13,3 +13,10 @@ H:\Asztalkfej\BH-gokartka\BH-gokart\obj\Debug\BH-gokart.exe.config
 H:\Asztalkfej\BH-gokartka\BH-gokart\obj\Debug\BH-gokart.csproj.CoreCompileInputs.cache
 H:\Asztalkfej\BH-gokartka\BH-gokart\obj\Debug\BH-gokart.exe
 H:\Asztalkfej\BH-gokartka\BH-gokart\obj\Debug\BH-gokart.pdb
+C:\Sajat\informatika\c#\BH-gokartka\BH-gokartka\BH-gokart\bin\Debug\BH-gokart.exe.config
+C:\Sajat\informatika\c#\BH-gokartka\BH-gokartka\BH-gokart\bin\Debug\BH-gokart.exe
+C:\Sajat\informatika\c#\BH-gokartka\BH-gokartka\BH-gokart\bin\Debug\BH-gokart.pdb
+C:\Sajat\informatika\c#\BH-gokartka\BH-gokartka\BH-gokart\obj\Debug\BH-gokart.csproj.AssemblyReference.cache
+C:\Sajat\informatika\c#\BH-gokartka\BH-gokartka\BH-gokart\obj\Debug\BH-gokart.csproj.CoreCompileInputs.cache
+C:\Sajat\informatika\c#\BH-gokartka\BH-gokartka\BH-gokart\obj\Debug\BH-gokart.exe
+C:\Sajat\informatika\c#\BH-gokartka\BH-gokartka\BH-gokart\obj\Debug\BH-gokart.pdb
